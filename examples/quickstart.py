@@ -9,7 +9,7 @@ import os
 import urllib.parse
 import urllib.request
 
-URL = "https://api.okdata.online/v1/wechat/posts/search"
+URL = "https://api.okdata.online/v1/wechat/search/posts"
 PARAMS = {"query": "咖啡店开业"}
 
 
